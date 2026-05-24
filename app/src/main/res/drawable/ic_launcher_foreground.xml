@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outermost Radar boundary circle (Centered at 54, 54, radius = 30) -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#10B981"
+        android:fillColor="#00000000" />
+
+    <!-- Middlest Radar circle (Centered at 54, 54, radius = 20) -->
+    <path
+        android:pathData="M54,34 A20,20 0 1,1 53.99,34 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#059669"
+        android:fillColor="#00000000" />
+
+    <!-- Innermost Radar circle (Centered at 54, 54, radius = 10) -->
+    <path
+        android:pathData="M54,44 A10,10 0 1,1 53.99,44 Z"
+        android:strokeWidth="1.0"
+        android:strokeColor="#047857"
+        android:fillColor="#00000000" />
+
+    <!-- Radar Crosshair lines intersecting at 54, 54 -->
+    <path
+        android:pathData="M18,54 L90,54"
+        android:strokeWidth="1.0"
+        android:strokeColor="#047857" />
+    <path
+        android:pathData="M54,18 L54,90"
+        android:strokeWidth="1.0"
+        android:strokeColor="#047857" />
+
+    <!-- Dynamic scanning sweep beam line from center 54,54 to top right 75, 33 -->
+    <path
+        android:pathData="M54,54 L75,33"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#34D399" />
+
+    <!-- Radar center core dot -->
+    <path
+        android:pathData="M54,50 A4,4 0 1,1 53.9,50 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Active discovered node point 1 (Upper Left quadrant) -->
+    <path
+        android:pathData="M38,38 A3,3 0 1,1 37.9,38 Z"
+        android:fillColor="#10B981" />
+
+    <!-- Active discovered node point 2 (Lower Right quadrant) -->
+    <path
+        android:pathData="M70,64 A3,3 0 1,1 69.9,64 Z"
+        android:fillColor="#34D399" />
+
+    <!-- Glowing Signal wave arc (Upper Right quadrant) -->
+    <path
+        android:pathData="M73,43 A22,22 0 0,1 77,54"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#10B981"
+        android:fillColor="#00000000" />
+</vector>

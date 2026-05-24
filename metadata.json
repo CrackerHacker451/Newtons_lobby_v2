@@ -1,0 +1,6 @@
+{
+  "name": "Newton's Lobby",
+  "description": "Decentralized campus OS connecting campus ecosystems: micro-freelance hiring board, hyper-local geofenced lobbies, sci-fi scanning radar, and dynamic student bot ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
